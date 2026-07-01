@@ -1,0 +1,35 @@
+{
+  "name": "call-recorder",
+  "version": "1.0.0",
+  "description": "Capacitor + React (Vite) Call Recorder app with a custom native Android recording plugin.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync": "npm run build && cap sync android",
+    "open:android": "cap open android",
+    "build:apk": "npm run sync && cd android && gradlew.bat assembleDebug"
+  },
+  "keywords": [
+    "capacitor",
+    "react",
+    "android",
+    "call-recorder",
+    "audio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}

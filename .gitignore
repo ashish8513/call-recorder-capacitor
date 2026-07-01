@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+*.iml
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
